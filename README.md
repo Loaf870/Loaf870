@@ -1,5 +1,7 @@
-## Hi there! I'm Aliff. 👋
-- Welcome to my GitHub profile! I'm a developer who likes building things with [your favorite tech].
+<h1 align="center">Hi :wave:, I'm Aliff</h1>
+<h3 align="center">A passionate frontend developer from Malaysia</h3>
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=loaf870&label=Profile%20views&color=0e75b6&style=flat" alt="loaf870" /> </p>
   
 - 🌱 I’m currently learning Discrete Structure, Digital Logic, Programming Technique I, Technology & Information System
 - 💯 The education I'm currently carving: Computer Graphics
