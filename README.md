@@ -2,12 +2,13 @@
 <h3 align="center">A passionate frontend developer from Malaysia</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=loaf870&label=Profile%20views&color=0e75b6&style=flat" alt="loaf870" /> </p>
-  
+
+- 🧑‍🎓 Position: Undergraduate Student
 - 🌱 I’m currently learning Discrete Structure, Digital Logic, Programming Technique I, Technology & Information System
 - 🖥️ Course: Computer Science(Graphics & Multimedia Software)
-- 🤔 I’m looking for help with 3-D Black Hole modelling
 - ✍️ My skills: Drawing, computing, coding
 - 📜 Certificate: SMKBBU SPM certificate, Foundation of Engineering student of UiTM
+- 🤔 I’m looking for help with 3-D Black Hole modelling
 - 📫 How to reach me: aliffnorman353@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: Foxes breed once per year!
