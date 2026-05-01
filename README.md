@@ -4,11 +4,11 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=loaf870&label=Profile%20views&color=0e75b6&style=flat" alt="loaf870" /> </p>
 
 - 🧑‍🎓 Position: Undergraduate Student
-- 🌱 I’m currently learning Discrete Structure, Digital Logic, Programming Technique I, Technology & Information System
+- 🌱 I’m currently learning Programming Technique II, Mathematics for Computer Graphics, Probability & Statistical Data Analysis, Computer Architecture & Organization, System Analysis & Development and Appreciation & Ethical Community
 - 🖥️ Course: Computer Science(Graphics & Multimedia Software)
-- ✍️ My skills: Drawing, computing, coding
+- ✍️ My skills: arts, science; computer and physical, programming, game development (in the future)
 - 📜 Certificate: SMKBBU SPM certificate, Foundation of Engineering student of UiTM
-- 🤔 I’m looking for help with 3-D Black Hole modelling
+- ⚫ I’m looking for help with 3-D Black Hole modelling
 - 📫 How to reach me: aliffnorman353@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: Foxes breed once per year!
