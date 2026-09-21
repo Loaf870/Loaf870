@@ -5,7 +5,7 @@
 
 - 🧑‍🎓 Position: Undergraduate Student
 - 🌱 I’m currently learning Programming Technique II, Mathematics for Computer Graphics, Probability & Statistical Data Analysis, Computer Architecture & Organization, System Analysis & Development and Appreciation & Ethical Community
-- 🖥️ Course: Computer Science(Graphics & Multimedia Software)
+- 🖥️ Course: Bachelor in Computer Science (Graphics & Multimedia Application)
 - ✍️ My skills: arts, science; computer and physical, programming, game development (in the future)
 - 📜 Certificate: SMKBBU SPM certificate, Foundation of Engineering student of UiTM
 - ⚫ I’m looking for help with 3-D Black Hole modelling
